@@ -1,0 +1,15 @@
+{
+  "name": "pdf-page-splitter",
+  "version": "1.0.0",
+  "description": "Split a large PDF into single-page PDFs (QWERTY-prefixed) and download them one by one with resume-on-restart progress tracking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^2.0.0",
+    "pdf-lib": "^1.17.1"
+  }
+}
